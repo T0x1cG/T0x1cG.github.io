@@ -7,11 +7,11 @@
   "countryRank": 5,
   "rank": "Prodigy",
   "rankImage": "https://htb-experience-prod-public-storage.s3.amazonaws.com/assets/ranks/svg/rank_prodigy.svg",
-  "level": 88,
+  "level": 89,
   "grade": 3,
-  "totalExperiencePoints": 127805,
-  "levelExperiencePoints": 3612,
-  "experienceUntilNextLevel": 537,
+  "totalExperiencePoints": 128940,
+  "levelExperiencePoints": 598,
+  "experienceUntilNextLevel": 3675,
   "streakWeeks": 29,
-  "updatedAt": "2026-12-12T09:36:36Z"
+  "updatedAt": "2026-12-13T04:28:45Z"
 }
