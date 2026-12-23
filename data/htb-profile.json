@@ -9,9 +9,9 @@
   "rankImage": "https://htb-experience-prod-public-storage.s3.amazonaws.com/assets/ranks/svg/rank_prodigy.svg",
   "level": 89,
   "grade": 3,
-  "totalExperiencePoints": 130620,
-  "levelExperiencePoints": 2278,
-  "experienceUntilNextLevel": 1995,
+  "totalExperiencePoints": 130820,
+  "levelExperiencePoints": 2478,
+  "experienceUntilNextLevel": 1795,
   "streakWeeks": 31,
-  "updatedAt": "2026-12-23T06:02:48Z"
+  "updatedAt": "2026-12-23T13:51:37Z"
 }
