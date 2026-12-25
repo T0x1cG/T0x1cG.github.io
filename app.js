@@ -1,7 +1,7 @@
 const $ = (selector, parent = document) => parent.querySelector(selector);
 const $$ = (selector, parent = document) => [...parent.querySelectorAll(selector)];
 
-let archive = { articles: [], writeups: [], certifications: [], achievements: [] };
+let archive = { articles: [], writeups: [], certifications: [], achievements: [], cves: [] };
 let activeFilter = "all";
 let writeupPage = 0;
 let activeWriteupCollection = "digital-dragons-2026";
@@ -86,10 +86,10 @@ function fileToDataUrl(file) {
   });
 }
 
-const pageIds = ["home", "research", "writeups", "projects", "credentials", "competitions", "contact", "search"];
-const pageNames = { home: "Home", research: "Sharing", writeups: "Writeups", projects: "Projects", credentials: "Certifications", competitions: "Competitions", contact: "Contact", search: "Search" };
-const pageIcons = { research: "sharing", writeups: "writeup", projects: "projects", credentials: "certifications", competitions: "competitions", contact: "contact", search: "search" };
-const icon = (name) => `<svg class="ui-icon" aria-hidden="true"><use href="assets/icons/ui.svg#${name}" /></svg>`;
+const pageIds = ["home", "research", "writeups", "cves", "projects", "credentials", "competitions", "contact", "search"];
+const pageNames = { home: "Home", research: "Sharing", writeups: "Writeups", cves: "CVEs", projects: "Projects", credentials: "Certifications", competitions: "Competitions", contact: "Contact", search: "Search" };
+const pageIcons = { research: "sharing", writeups: "writeup", cves: "cves", projects: "projects", credentials: "certifications", competitions: "competitions", contact: "contact", search: "search" };
+const icon = (name) => `<svg class="ui-icon" aria-hidden="true"><use href="assets/icons/ui.svg?v=20261225#${name}" /></svg>`;
 
 function closeNavigation() {
   document.body.classList.remove("menu-open");
@@ -559,6 +559,26 @@ function renderSeparatedCredentials() {
     : '<div class="loading-card">No competition results published yet.</div>';
 }
 
+function renderCves() {
+  const items = archive.cves;
+  if (items.length) $("#cveCount").textContent = String(items.length);
+  $("#cveGrid").innerHTML = items.map((item) => {
+    const links = [["CVE record", item.url], ["Vendor advisory", item.advisory]]
+      .map(([label, target]) => [label, safeLinkUrl(target)])
+      .filter(([, url]) => url)
+      .map(([label, url]) => `<a href="${escapeHtml(url.href)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(`${label} for ${item.id}`)}">${label} ↗</a>`).join("");
+    return `<article class="research-card cve-card">
+      <span class="card-top"><span class="topic">${icon("cves")}${escapeHtml(item.id)} · ${escapeHtml(item.label)}</span><span>${dateLabel(item.createdAt)}</span></span>
+      <h3>${escapeHtml(item.title)}</h3>
+      <p>${escapeHtml(item.summary)}</p>
+      <span class="card-bottom">
+        <span class="tags"><i class="tag cve-severity" data-severity="${escapeHtml(String(item.severity).toLowerCase())}">${escapeHtml(item.severity)} ${escapeHtml(item.cvss)}</i><i class="tag">${escapeHtml(item.cwe)}</i><i class="tag">Fixed in ${escapeHtml(item.fixed)}</i><i class="tag">${escapeHtml(item.credit)}</i></span>
+        <span class="cve-links">${links}</span>
+      </span>
+    </article>`;
+  }).join("") || '<div class="loading-card">No CVEs published yet.</div>';
+}
+
 function allEntries() {
   return Object.entries(archive).flatMap(([type, entries]) => entries.map((entry) => ({ ...entry, type })))
     .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
@@ -667,9 +687,11 @@ async function refreshArchive() {
   delete archive.notes;
   archive.certifications ||= [];
   archive.achievements ||= [];
+  archive.cves ||= [];
   renderArticles();
   renderWriteups();
   renderSeparatedCredentials();
+  renderCves();
   renderDiscovery();
   renderManageList();
   const requestedWriteup = new URL(location.href).searchParams.get("writeup");
@@ -947,6 +969,7 @@ async function initialize() {
       : 'Could not load the public sharing archive. Refresh the page or clear the browser cache.';
     $("#articleGrid").innerHTML = '<div class="loading-card">' + localHelp + '</div>';
     $("#writeupGrid").innerHTML = '<div class="loading-card">' + localHelp + '</div>';
+    $("#cveGrid").innerHTML = '<div class="loading-card">' + localHelp + '</div>';
     $("#latestGrid").innerHTML = '<div class="loading-card">Could not load the archive. Please refresh to try again.</div>';
     console.error(error);
   }

@@ -288,13 +288,32 @@
   ],
   "achievements": [
     {
+      "id": "lancang-mekong-2026",
+      "label": "LANCANG-MEKONG · SIEM REAP",
+      "title": "Lancang-Mekong Regional Cybersecurity Competition 2026 — Champion",
+      "summary": "1st of 10 university teams with WillHack4Coffee, representing CADT, Cambodia",
+      "image": "assets/competitions/lancang-mekong-2026.webp",
+      "tags": [
+        "CTF",
+        "team",
+        "regional"
+      ],
+      "body": "Won first place as a member of WillHack4Coffee, representing the Cambodia Academy of Digital Technology (CADT). The CTF ran November 10–12, 2026 in Siem Reap, with 40 students in 10 teams from Cambodia, Laos, Myanmar and Vietnam.",
+      "url": "https://www.tech-cambodia.com/articles/cadt-and-rupp-teams-triumph-at-the-lancang-mekong-regional-cybersecurity-competition-2026",
+      "createdAt": "2026-11-12T10:00:00.000Z"
+    },
+    {
       "id": "blackhat-mea-qualification-2026",
       "label": "BLACK HAT MEA · SAFCSP",
       "title": "BlackHat MEA Qualification CTF 2026 — 133rd Place",
       "summary": "133rd place with team WillHack4Coffee",
       "image": "assets/competitions/blackhat-mea-2026.webp",
       "imageSource": "https://0xc0ff33.sh/assets/images/competitions/04417e9be6.webp",
-      "tags": ["CTF", "team", "Black Hat MEA"],
+      "tags": [
+        "CTF",
+        "team",
+        "Black Hat MEA"
+      ],
       "body": "Team WillHack4Coffee placed 133rd in BlackHat MEA Qualification CTF 2026.",
       "url": "https://flagyard.com/events/3468f495-a92c-498b-90c2-994dfb99ea0b",
       "createdAt": "2026-09-05T00:00:00.000Z"
@@ -305,7 +324,11 @@
       "title": "Cyber Apocalypse CTF 2026 — 102nd Place",
       "summary": "WillHack4Coffee · 102nd of 6,744 teams · 136/136 challenges · 69,425 points",
       "image": "assets/competitions/cyber-apocalypse-2026.png",
-      "tags": ["CTF", "team", "Hack The Box"],
+      "tags": [
+        "CTF",
+        "team",
+        "Hack The Box"
+      ],
       "body": "Participated in Cyber Apocalypse CTF 2026: The Salt Crown, July 24–29, 2026. Certificate issued to Chanserey Savon for team WillHack4Coffee, ranked 102nd of 6,744 teams with all 136 challenges solved and 69,425 points.",
       "url": "https://ctf.hackthebox.com/event/3432/scoreboard",
       "createdAt": "2026-07-29T00:00:00.000Z"
@@ -368,6 +391,92 @@
       "body": "Placed 10th in Koh Ker OSINT CTF 2025 with a final score of 675 points.",
       "url": "",
       "createdAt": "2025-01-01T10:00:00.000Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-138223",
+      "label": "Databasement",
+      "title": "Template injection in toast notifications",
+      "summary": "The toast icon value was compiled as part of a Blade template, allowing unauthenticated remote code execution.",
+      "severity": "Critical",
+      "cvss": "10.0",
+      "cwe": "CWE-1336",
+      "fixed": "1.7.13",
+      "credit": "Reporter",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-138223",
+      "advisory": "https://github.com/David-Crty/databasement/security/advisories/GHSA-76f6-wp5v-23c2",
+      "createdAt": "2026-11-29T12:15:20.827Z"
+    },
+    {
+      "id": "CVE-2026-138113",
+      "label": "Synaplan",
+      "title": "Missing authentication in the legacy API",
+      "summary": "The legacy endpoint trusted a user_id request parameter instead of the session, exposing other users’ data.",
+      "severity": "High",
+      "cvss": "7.3",
+      "cwe": "CWE-306",
+      "fixed": "5.6.7",
+      "credit": "Reporter",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-138113",
+      "advisory": "https://github.com/metadist/synaplan/security/advisories/GHSA-phrw-3wm4-3xcx",
+      "createdAt": "2026-11-29T04:15:17.315Z"
+    },
+    {
+      "id": "CVE-2026-138112",
+      "label": "Synaplan",
+      "title": "Missing authorization in API key creation",
+      "summary": "The legacy createApiKey action issued an API key for any user, leading to account takeover.",
+      "severity": "High",
+      "cvss": "7.3",
+      "cwe": "CWE-862",
+      "fixed": "5.6.7",
+      "credit": "Reporter",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-138112",
+      "advisory": "https://github.com/metadist/synaplan/security/advisories/GHSA-phrw-3wm4-3xcx",
+      "createdAt": "2026-11-29T04:00:31.448Z"
+    },
+    {
+      "id": "CVE-2026-134254",
+      "label": "Admidio",
+      "title": "Path traversal in Documents & Files rename",
+      "summary": "An unvalidated file name let users with folder upload permission move files outside the documents directory, including into the web root.",
+      "severity": "High",
+      "cvss": "7.1",
+      "cwe": "CWE-22",
+      "fixed": "5.0.18",
+      "credit": "Finder",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-134254",
+      "advisory": "https://github.com/Admidio/admidio/security/advisories/GHSA-4fqv-v627-2ggm",
+      "createdAt": "2026-11-21T16:35:52.547Z"
+    },
+    {
+      "id": "CVE-2026-138224",
+      "label": "Databasement",
+      "title": "Argument injection in database dump flags",
+      "summary": "Abbreviated option names bypassed the dump_flags deny-list, letting an authenticated user control where a dump is written.",
+      "severity": "Medium",
+      "cvss": "4.7",
+      "cwe": "CWE-88",
+      "fixed": "1.8.2",
+      "credit": "Reporter",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-138224",
+      "advisory": "https://github.com/David-Crty/databasement/security/advisories/GHSA-p37f-64w2-j6hw",
+      "createdAt": "2026-11-29T12:30:22.455Z"
+    },
+    {
+      "id": "CVE-2026-109630",
+      "label": "ERPNext",
+      "title": "Missing authorization in endpoints",
+      "summary": "Certain endpoints skipped permission checks, letting authenticated users read data beyond their role.",
+      "severity": "Medium",
+      "cvss": "4.3",
+      "cwe": "CWE-862",
+      "fixed": "15.121.0 / 16.34.0",
+      "credit": "Co-reporter",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-109630",
+      "advisory": "https://github.com/frappe/erpnext/security/advisories/GHSA-pr7v-95jp-gwwv",
+      "createdAt": "2026-10-12T22:22:09.679Z"
     }
   ]
 }
