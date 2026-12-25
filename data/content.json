@@ -289,9 +289,9 @@
   "achievements": [
     {
       "id": "lancang-mekong-2026",
-      "label": "LANCANG-MEKONG · SIEM REAP",
+      "label": "MPTC × LANCANG-MEKONG COOPERATION",
       "title": "Lancang-Mekong Regional Cybersecurity Competition 2026 — Champion",
-      "summary": "1st of 10 university teams with WillHack4Coffee, representing CADT, Cambodia",
+      "summary": "1st place · Team WillHack4Coffee · 10 university teams · Siem Reap, Cambodia",
       "image": "assets/competitions/lancang-mekong-2026.webp",
       "tags": [
         "CTF",
@@ -304,9 +304,9 @@
     },
     {
       "id": "cscv-2026-third-prize",
-      "label": "VIETNAM NATIONAL CYBERSECURITY ASSOCIATION",
+      "label": "VIETNAM NATIONAL CYBERSECURITY ASSOCIATION (NCA)",
       "title": "Cybersecurity Student Contest Vietnam 2026 — Third Prize",
-      "summary": "Third Prize in Group B (Jeopardy) with team WillHack4Coffee, representing CADT",
+      "summary": "Third Prize · Team WillHack4Coffee · Group B (Jeopardy)",
       "image": "assets/competitions/cscv-2026.webp",
       "tags": [
         "CTF",
@@ -314,14 +314,14 @@
         "CSCV"
       ],
       "body": "Awarded Third Prize in Group B (Jeopardy) of Cybersecurity Student Contest Vietnam 2026 as a member of WillHack4Coffee, representing the Cambodia Academy of Digital Technology. Certificate issued by the Vietnam National Cybersecurity Association on October 26, 2026.",
-      "url": "",
+      "url": "https://jeo.cscv.vn/scores",
       "createdAt": "2026-10-26T10:00:00.000Z"
     },
     {
       "id": "singapore-cyber-conquest-2026",
-      "label": "CSA SINGAPORE · TRENDAI",
+      "label": "CSA SINGAPORE × TRENDAI",
       "title": "Singapore Cyber Conquest 2026 — 6th Place",
-      "summary": "6th in the Open Category · On-site finals at Singapore International Cyber Week, Marina Bay Sands",
+      "summary": "6th place · Team WillHack4Coffee · Open Category finals at Singapore International Cyber Week",
       "image": "assets/competitions/singapore-cyber-conquest-2026.webp",
       "gallery": [
         "assets/competitions/singapore-cyber-conquest-2026-certificate.webp"
@@ -337,9 +337,9 @@
     },
     {
       "id": "digital-dragons-2026-final",
-      "label": "DIGITAL DRAGONS · DA NANG",
+      "label": "EVVO LABS × VKU × NCA",
       "title": "Digital Dragons: The Cybersecurity Challenge 2026 — Finalist",
-      "summary": "Final round at VKU, Da Nang, Vietnam, representing CADT in the first year open to international teams",
+      "summary": "Finalist · Team WillHack4Coffee · Final round in Da Nang, Vietnam",
       "image": "assets/competitions/digital-dragons-2026.webp",
       "tags": [
         "CTF",
@@ -347,14 +347,14 @@
         "DDC"
       ],
       "body": "Competed in the final round of Digital Dragons: The Cybersecurity Challenge (DDC 2026) on September 19–20, 2026 at the Vietnam-Korea University of Information and Communication Technology in Da Nang, representing the Cambodia Academy of Digital Technology.",
-      "url": "https://vku.udn.vn/?p=38488",
+      "url": "https://digitaldragonsctf.com/en/contest",
       "createdAt": "2026-09-20T10:00:00.000Z"
     },
     {
       "id": "blackhat-mea-qualification-2026",
       "label": "BLACK HAT MEA · SAFCSP",
       "title": "BlackHat MEA Qualification CTF 2026 — 133rd Place",
-      "summary": "133rd place with team WillHack4Coffee",
+      "summary": "133rd place · Team WillHack4Coffee",
       "image": "assets/competitions/blackhat-mea-2026.webp",
       "imageSource": "https://0xc0ff33.sh/assets/images/competitions/04417e9be6.webp",
       "tags": [
@@ -367,10 +367,25 @@
       "createdAt": "2026-09-05T00:00:00.000Z"
     },
     {
+      "id": "cncc-2026-top-3",
+      "label": "MINISTRY OF POST AND TELECOMMUNICATIONS (MPTC)",
+      "title": "Cambodia National Cybersecurity Competition (CNCC) 2026 — 3rd Place",
+      "summary": "3rd place · Team WillHack4Coffee",
+      "image": "assets/competitions/cncc-2026.webp",
+      "tags": [
+        "CTF",
+        "team",
+        "CNCC"
+      ],
+      "body": "Placed 3rd at the Cambodia National Cybersecurity Competition (CNCC) 2026 as a member of WillHack4Coffee.",
+      "url": "https://www.facebook.com/share/p/1HuKaHGLCH/",
+      "createdAt": "2026-08-16T10:00:00.000Z"
+    },
+    {
       "id": "cyber-apocalypse-2026",
       "label": "HACK THE BOX · THE SALT CROWN",
       "title": "Cyber Apocalypse CTF 2026 — 102nd Place",
-      "summary": "WillHack4Coffee · 102nd of 6,744 teams · 136/136 challenges · 69,425 points",
+      "summary": "102nd of 6,744 teams · Team WillHack4Coffee · 136/136 challenges · 69,425 points",
       "image": "assets/competitions/cyber-apocalypse-2026.png",
       "tags": [
         "CTF",
@@ -383,37 +398,22 @@
     },
     {
       "id": "cyber-arena-2026",
-      "label": "COMPETITION / CTF",
+      "label": "MINISTRY OF POST AND TELECOMMUNICATIONS (MPTC)",
       "title": "Cyber Arena 2026 — 1st Place",
-      "summary": "First place with team WillHack4Coffee",
+      "summary": "1st of 157 teams · Team WillHack4Coffee",
       "image": "assets/competitions/cyber-arena-2026.webp",
       "tags": [
         "CTF",
         "team"
       ],
       "body": "Awarded first place at Cyber Arena 2026 as a member of WillHack4Coffee.",
-      "url": "",
-      "createdAt": "2026-01-01T10:00:00.000Z"
-    },
-    {
-      "id": "cncc-2026-top-3",
-      "label": "COMPETITION / CTF",
-      "title": "CNCC 2026 — Top 3",
-      "summary": "Top 3 finish with team WillHack4Coffee",
-      "image": "assets/competitions/cncc-2026.webp",
-      "tags": [
-        "CTF",
-        "team",
-        "CNCC"
-      ],
-      "body": "Achieved a Top 3 finish at CNCC 2026 as a member of WillHack4Coffee.",
-      "url": "",
-      "createdAt": "2026-01-02T10:00:00.000Z"
+      "url": "https://www.linkedin.com/posts/mptcgovkhmer_cyberarena2026-cybersecurity-cyberchallenge-activity-7478691235474350080-vyWt",
+      "createdAt": "2026-06-27T10:00:00.000Z"
     },
     {
       "id": "cncc-2025-cryptography-selection",
-      "label": "COMPETITION / CRYPTOGRAPHY",
-      "title": "CNCC 2025 — Top Cryptography Selection",
+      "label": "MINISTRY OF POST AND TELECOMMUNICATIONS (MPTC)",
+      "title": "Cambodia National Cybersecurity Competition (CNCC) 2025 — Top Cryptography Selection",
       "summary": "Selected among the top competitors in the Cryptography category",
       "image": "assets/competitions/cncc-2025.webp",
       "tags": [
@@ -422,8 +422,8 @@
         "CNCC"
       ],
       "body": "Selected among the top competitors in the Cryptography category at CNCC 2025.",
-      "url": "",
-      "createdAt": "2025-01-02T10:00:00.000Z"
+      "url": "https://mptc.gov.kh/en/2025/05/secretary-of-state-chun-vat-presided-over-the-award-ceremony-of-the-cambodia-national-cybersecurity-competition-2025/",
+      "createdAt": "2025-05-18T10:00:00.000Z"
     },
     {
       "id": "koh-ker-osint-ctf-2025-top-10",
