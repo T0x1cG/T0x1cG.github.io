@@ -303,6 +303,21 @@
       "createdAt": "2026-11-12T10:00:00.000Z"
     },
     {
+      "id": "cscv-2026-third-prize",
+      "label": "VIETNAM NATIONAL CYBERSECURITY ASSOCIATION",
+      "title": "Cybersecurity Student Contest Vietnam 2026 — Third Prize",
+      "summary": "Third Prize in Group B (Jeopardy) with team WillHack4Coffee, representing CADT",
+      "image": "assets/competitions/cscv-2026.webp",
+      "tags": [
+        "CTF",
+        "team",
+        "CSCV"
+      ],
+      "body": "Awarded Third Prize in Group B (Jeopardy) of Cybersecurity Student Contest Vietnam 2026 as a member of WillHack4Coffee, representing the Cambodia Academy of Digital Technology. Certificate issued by the Vietnam National Cybersecurity Association on October 26, 2026.",
+      "url": "",
+      "createdAt": "2026-10-26T10:00:00.000Z"
+    },
+    {
       "id": "blackhat-mea-qualification-2026",
       "label": "BLACK HAT MEA · SAFCSP",
       "title": "BlackHat MEA Qualification CTF 2026 — 133rd Place",
