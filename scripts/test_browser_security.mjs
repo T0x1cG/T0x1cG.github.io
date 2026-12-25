@@ -47,6 +47,7 @@ assert.equal(run(`contentEntryPath('writeups/a', 'a/b?x=1#fragment')`), '/api/co
 
 assert.equal(hasPublishedFlag('flag{test-secret}'), true);
 assert.equal(hasPublishedFlag('HTB{test-secret}'), true);
+assert.equal(hasPublishedFlag('AICA{test-secret}'), true);
 assert.equal(hasPublishedFlag('flag{REDACTED} and flag{<uuid4>}'), true);
 assert.equal(hasPublishedFlag('The known prefix is flag{.'), true);
 assert.equal(hasPublishedFlag('[recovered challenge answer omitted]'), false);

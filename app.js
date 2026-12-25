@@ -4,15 +4,14 @@ const $$ = (selector, parent = document) => [...parent.querySelectorAll(selector
 let archive = { articles: [], writeups: [], certifications: [], achievements: [], cves: [] };
 let activeFilter = "all";
 let writeupPage = 0;
-let activeWriteupCollection = "digital-dragons-2026";
+let activeWriteupCollection = "aica-ctf-2026";
 let activeJeopardyCategory = "all";
 const writeupsPerPage = 4;
 let activeWriteupId = "";
 const markdownCache = new Map();
 const documentRenders = new WeakMap();
 const writeupCompetitions = {
-  "digital-dragons-2026": "The Digital Dragons CTF 2026",
-  "cyber-arena-2026": "Cyber Arena 2026"
+  "aica-ctf-2026": "AICA CTF 2026"
 };
 let adminStatus = { configured: false, authenticated: false };
 const localBackend = ["localhost", "127.0.0.1", "::1"].includes(location.hostname);
@@ -170,7 +169,7 @@ function renderArticles() {
 }
 
 function writeupCollection(item) {
-  return item.competition || (item.collection === "jeopardy" ? "cyber-arena-2026" : "");
+  return item.competition || (item.collection === "jeopardy" ? "aica-ctf-2026" : "");
 }
 
 function filteredWriteups() {

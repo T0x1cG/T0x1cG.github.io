@@ -29,7 +29,7 @@ const writeupIds = new Set();
 for (const item of archive.writeups) {
   assert.ok(!writeupIds.has(item.id), `Duplicate writeup ID: ${item.id}`);
   writeupIds.add(item.id);
-  assert.ok(['digital-dragons-2026', 'cyber-arena-2026'].includes(item.competition), `Missing competition: ${item.id}`);
+  assert.ok(['aica-ctf-2026'].includes(item.competition), `Missing competition: ${item.id}`);
   assert.ok(item.document && !item.pdf, `Writeups must display text directly: ${item.id}`);
   const path = item.document;
   assert.match(path, /^assets\/writeups\/[a-z0-9/_-]+\.md$/i);
