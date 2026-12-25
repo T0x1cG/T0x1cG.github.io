@@ -163,8 +163,21 @@ footer { grid-column: 1 / -1; border-top: 1px solid var(--line); padding: 23px 0
 .contact-arrow { margin-left: auto; color: var(--faint); }
 .contact-small { color: var(--muted); font-size: 12px; margin-top: 22px; }
 .loading-card { padding: 28px; color: var(--muted); border: 1px dashed var(--line); border-radius: 8px; }
+/* Writeup thumbnails and difficulty. */
+.writeup-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.writeup-grid > .loading-card { grid-column: 1 / -1; }
+.writeup-card { overflow: hidden; }
+.writeup-card .card-bottom { margin-top: auto; padding-top: 15px; }
+.writeup-thumb { display: block; width: calc(100% + 50px); max-width: none; height: 170px; margin: -22px -25px 18px; object-fit: cover; object-position: top left; border-bottom: 1px solid var(--line); }
+.difficulty { font-style: normal; font-weight: 600; color: var(--level); background: color-mix(in srgb, var(--level) 14%, transparent); }
+.difficulty[data-difficulty="easy"] { --level: #7fcf9b; }
+.difficulty[data-difficulty="medium"] { --level: #dcc268; }
+.difficulty[data-difficulty="hard"] { --level: #f58a8a; }
+html[data-theme="light"] .difficulty[data-difficulty="easy"] { --level: #1f6b3a; }
+html[data-theme="light"] .difficulty[data-difficulty="medium"] { --level: #755b00; }
+html[data-theme="light"] .difficulty[data-difficulty="hard"] { --level: #b3261e; }
 /* CVEs and home highlights. */
-.home-highlights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 34px; }
+.home-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 34px; }
 .home-highlights a { display: flex; flex-direction: column; gap: 5px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 9px; background: var(--panel); }
 .home-highlights a:hover { border-color: var(--faint); background: var(--hover); color: inherit; }
 .home-highlights small { color: var(--accent); font: 10px/1.6 var(--mono); }
@@ -293,6 +306,8 @@ form textarea { min-height: 180px; resize: vertical; }
   .hero-summary { font-size: 13px; }
   .hero-subtext { font-size: 12px; }
   .research-card { padding: 18px 20px; }
+  .writeup-grid, .home-highlights { grid-template-columns: 1fr; }
+  .writeup-thumb { width: calc(100% + 40px); margin: -18px -20px 16px; }
   .research-card h3 { font-size: 18px; }
   footer { font-size: 9px; flex-wrap: wrap; gap: 12px; }
   footer > span:nth-child(2) { display: none; }
@@ -315,6 +330,7 @@ form textarea { min-height: 180px; resize: vertical; }
   .eyebrow { font-size: 9px; letter-spacing: 1px; }
   .card-top { font-size: 9px; }
   .research-card { padding: 18px; }
+  .writeup-thumb { width: calc(100% + 36px); margin: -18px -18px 16px; }
   .research-card h3 { font-size: 17px; }
   .writeup-classifier small { display: none; }
   .writeup-classifier b { margin-left: auto; }

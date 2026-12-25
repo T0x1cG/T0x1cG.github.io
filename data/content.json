@@ -35,7 +35,7 @@
       "collection": "jeopardy",
       "competition": "aica-ctf-2026",
       "category": "Forensics",
-      "label": "AICA CTF 2026 · Forensics · Hard",
+      "label": "AICA CTF 2026 · Forensics",
       "title": "Silent Visitor",
       "summary": "Tracing a phishing mail to a Go implant: registry hives, a Thunderbird mailbox, persistence, and an XOR-encoded C2 token.",
       "tags": [
@@ -44,14 +44,16 @@
         "malware analysis"
       ],
       "createdAt": "2026-12-20T00:00:00.000Z",
-      "document": "assets/writeups/aica-ctf-2026/silent-visitor.md"
+      "document": "assets/writeups/aica-ctf-2026/silent-visitor.md",
+      "difficulty": "Hard",
+      "thumbnail": "assets/writeups/aica-ctf-2026/thumbs/silent-visitor.webp"
     },
     {
       "id": "aica-ctf-2026-multiverse",
       "collection": "jeopardy",
       "competition": "aica-ctf-2026",
       "category": "Forensics",
-      "label": "AICA CTF 2026 · Forensics · Hard",
+      "label": "AICA CTF 2026 · Forensics",
       "title": "MultiVerse",
       "summary": "Recovering a deleted rclone config from resident $MFT data to follow exfiltrated files into cloud storage.",
       "tags": [
@@ -60,7 +62,9 @@
         "Velociraptor"
       ],
       "createdAt": "2026-12-20T00:00:00.000Z",
-      "document": "assets/writeups/aica-ctf-2026/multiverse.md"
+      "document": "assets/writeups/aica-ctf-2026/multiverse.md",
+      "difficulty": "Hard",
+      "thumbnail": "assets/writeups/aica-ctf-2026/thumbs/multiverse.webp"
     },
     {
       "id": "aica-ctf-2026-hidden-escrow",
@@ -76,14 +80,15 @@
         "AES-GCM"
       ],
       "createdAt": "2026-12-20T00:00:00.000Z",
-      "document": "assets/writeups/aica-ctf-2026/hidden-escrow.md"
+      "document": "assets/writeups/aica-ctf-2026/hidden-escrow.md",
+      "thumbnail": "assets/writeups/aica-ctf-2026/thumbs/hidden-escrow.webp"
     },
     {
       "id": "aica-ctf-2026-mole",
       "collection": "jeopardy",
       "competition": "aica-ctf-2026",
       "category": "Forensics",
-      "label": "AICA CTF 2026 · Forensics · Medium",
+      "label": "AICA CTF 2026 · Forensics",
       "title": "Mole",
       "summary": "Rebuilding a remote desktop session from the RDP bitmap cache left on a workstation’s disk.",
       "tags": [
@@ -92,14 +97,16 @@
         "bmc-tools"
       ],
       "createdAt": "2026-12-20T00:00:00.000Z",
-      "document": "assets/writeups/aica-ctf-2026/mole.md"
+      "document": "assets/writeups/aica-ctf-2026/mole.md",
+      "difficulty": "Medium",
+      "thumbnail": "assets/writeups/aica-ctf-2026/thumbs/mole.webp"
     },
     {
       "id": "aica-ctf-2026-notfs-workshop",
       "collection": "jeopardy",
       "competition": "aica-ctf-2026",
       "category": "Forensics",
-      "label": "AICA CTF 2026 · Forensics · Medium",
+      "label": "AICA CTF 2026 · Forensics",
       "title": "NotFS Workshop",
       "summary": "Restoring a wiped partition table with TestDisk and repairing a damaged PNG signature.",
       "tags": [
@@ -108,14 +115,16 @@
         "file signatures"
       ],
       "createdAt": "2026-12-20T00:00:00.000Z",
-      "document": "assets/writeups/aica-ctf-2026/notfs-workshop.md"
+      "document": "assets/writeups/aica-ctf-2026/notfs-workshop.md",
+      "difficulty": "Medium",
+      "thumbnail": "assets/writeups/aica-ctf-2026/thumbs/notfs-workshop.webp"
     },
     {
       "id": "aica-ctf-2026-pdf-somlab",
       "collection": "jeopardy",
       "competition": "aica-ctf-2026",
       "category": "Forensics",
-      "label": "AICA CTF 2026 · Forensics · Medium",
+      "label": "AICA CTF 2026 · Forensics",
       "title": "PDF Somlab",
       "summary": "Getting an encrypted zip out of a fake Linux shell built from PDF form fields and JavaScript.",
       "tags": [
@@ -124,14 +133,16 @@
         "ZipCrypto"
       ],
       "createdAt": "2026-12-20T00:00:00.000Z",
-      "document": "assets/writeups/aica-ctf-2026/pdf-somlab.md"
+      "document": "assets/writeups/aica-ctf-2026/pdf-somlab.md",
+      "difficulty": "Medium",
+      "thumbnail": "assets/writeups/aica-ctf-2026/thumbs/pdf-somlab.webp"
     },
     {
       "id": "aica-ctf-2026-tuk-tuk-odyssey",
       "collection": "jeopardy",
       "competition": "aica-ctf-2026",
       "category": "Forensics",
-      "label": "AICA CTF 2026 · Forensics · Medium",
+      "label": "AICA CTF 2026 · Forensics",
       "title": "Tuk-Tuk Odyssey",
       "summary": "Finding the one odd request in a packet capture and decoding its header into a GPS position.",
       "tags": [
@@ -140,14 +151,16 @@
         "geolocation"
       ],
       "createdAt": "2026-12-20T00:00:00.000Z",
-      "document": "assets/writeups/aica-ctf-2026/tuk-tuk-odyssey.md"
+      "document": "assets/writeups/aica-ctf-2026/tuk-tuk-odyssey.md",
+      "difficulty": "Medium",
+      "thumbnail": "assets/writeups/aica-ctf-2026/thumbs/tuk-tuk-odyssey.webp"
     },
     {
       "id": "aica-ctf-2026-misty-peak",
       "collection": "jeopardy",
       "competition": "aica-ctf-2026",
       "category": "Forensics",
-      "label": "AICA CTF 2026 · Forensics · Easy",
+      "label": "AICA CTF 2026 · Forensics",
       "title": "Misty Peak",
       "summary": "Carving a zip appended to a JPEG, then reading a message hidden in trailing whitespace.",
       "tags": [
@@ -156,7 +169,9 @@
         "stegsnow"
       ],
       "createdAt": "2026-12-20T00:00:00.000Z",
-      "document": "assets/writeups/aica-ctf-2026/misty-peak.md"
+      "document": "assets/writeups/aica-ctf-2026/misty-peak.md",
+      "difficulty": "Easy",
+      "thumbnail": "assets/writeups/aica-ctf-2026/thumbs/misty-peak.webp"
     }
   ],
   "certifications": [

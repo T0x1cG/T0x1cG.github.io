@@ -6,7 +6,7 @@ let activeFilter = "all";
 let writeupPage = 0;
 let activeWriteupCollection = "aica-ctf-2026";
 let activeJeopardyCategory = "all";
-const writeupsPerPage = 4;
+const writeupsPerPage = 8;
 let activeWriteupId = "";
 const markdownCache = new Map();
 const documentRenders = new WeakMap();
@@ -123,11 +123,21 @@ function archiveEntries() {
   ];
 }
 
+function difficultyBadge(item) {
+  const level = String(item.difficulty || "");
+  return ["Easy", "Medium", "Hard"].includes(level) ? `<i class="tag difficulty" data-difficulty="${level.toLowerCase()}">${level}</i>` : "";
+}
+
+function writeupThumbnail(item) {
+  if (!/^assets\/writeups\/[a-z0-9/_-]+\.webp$/i.test(item.thumbnail || "")) return "";
+  return `<img class="writeup-thumb" src="${escapeHtml(item.thumbnail)}" alt="" width="720" height="480" loading="lazy" />`;
+}
+
 function entryCard(item) {
   return `<button type="button" class="research-card" data-open-kind="${escapeHtml(item.kind)}" data-open-id="${escapeHtml(item.id)}">
     <span class="card-top"><span class="topic">${icon(item.kind === "writeup" ? "writeup" : "sharing")}${escapeHtml(item.kind === "writeup" ? `${writeupCompetitions[writeupCollection(item)]} · ${item.category}` : "Sharing · Learning resource")}</span><span>${dateLabel(item.createdAt)}</span></span>
     <h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.summary)}</p>
-    <span class="card-bottom"><span class="tags">${(item.tags || []).slice(0, 3).map((tag) => `<i class="tag">${escapeHtml(tag)}</i>`).join("")}</span><span class="read-arrow" aria-hidden="true">↗</span></span>
+    <span class="card-bottom"><span class="tags">${difficultyBadge(item)}${(item.tags || []).slice(0, 3).map((tag) => `<i class="tag">${escapeHtml(tag)}</i>`).join("")}</span><span class="read-arrow" aria-hidden="true">↗</span></span>
   </button>`;
 }
 
@@ -192,10 +202,13 @@ function renderWriteups() {
   });
   const categoryBar = $("#jeopardyCategories");
   const categories = ["all", ...new Set(archive.writeups.filter((item) => writeupCollection(item) === activeWriteupCollection).map((item) => item.category))];
+  $(".writeup-classifier").hidden = $$('[data-writeup-collection]').length < 2;
+  categoryBar.hidden = categories.length < 3;
   categoryBar.innerHTML = '<span>FILTER CATEGORY</span>' + categories.map((category) => `<button type="button" data-jeopardy-category="${escapeHtml(category)}" class="${category === activeJeopardyCategory ? "active" : ""}" aria-pressed="${category === activeJeopardyCategory}">${escapeHtml(category === "all" ? "All" : category)}</button>`).join("");
   const totalPages = Math.max(1, Math.ceil(items.length / writeupsPerPage));
   writeupPage = Math.min(writeupPage, totalPages - 1);
   const visible = items.slice(writeupPage * writeupsPerPage, (writeupPage + 1) * writeupsPerPage);
+  $(".writeup-toolbar").hidden = totalPages < 2;
   $("#writeupPageLabel").textContent = `PAGE ${String(writeupPage + 1).padStart(2, "0")} / ${String(totalPages).padStart(2, "0")}`;
   $("#writeupPrev").disabled = writeupPage === 0;
   $("#writeupNext").disabled = writeupPage >= totalPages - 1;
@@ -205,11 +218,12 @@ function renderWriteups() {
   }
   host.innerHTML = visible.map((item, index) => `
     <button class="research-card writeup-card" type="button" data-writeup-id="${escapeHtml(item.id)}" data-index="${String((writeupPage * writeupsPerPage) + index + 1).padStart(2, "0")}">
+      ${writeupThumbnail(item)}
       <span class="card-top"><span class="topic">${icon("writeup")}${escapeHtml(item.label || "CTF WRITEUP")}</span><span>${dateLabel(item.createdAt)}</span></span>
       <h3>${escapeHtml(item.title)}</h3>
       <p>${escapeHtml(item.summary)}</p>
       <span class="card-bottom">
-        <span class="tags">${(item.tags || []).slice(0, 3).map((tag) => `<i class="tag">${escapeHtml(tag)}</i>`).join("")}</span>
+        <span class="tags">${difficultyBadge(item)}${(item.tags || []).slice(0, 3).map((tag) => `<i class="tag">${escapeHtml(tag)}</i>`).join("")}</span>
         <i class="read-arrow">↗</i>
       </span>
     </button>
