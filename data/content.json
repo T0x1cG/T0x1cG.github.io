@@ -288,6 +288,21 @@
   ],
   "achievements": [
     {
+      "id": "aica-ctf-2026",
+      "label": "AI & CYBERSECURITY ACADEMY (AICA) × WH4C",
+      "title": "AICA CTF 2026 — Challenge Author & Organizer",
+      "summary": "Challenge Author & Organizer · Team WillHack4Coffee · Final round December 19, 2026",
+      "image": "assets/competitions/aica-ctf-2026.webp",
+      "tags": [
+        "CTF",
+        "challenge author",
+        "organizer"
+      ],
+      "body": "Authored challenges for and helped organize AICA CTF 2026 as a member of WillHack4Coffee, with the final round held on December 19, 2026. Certificate of Appreciation awarded by the AI & Cybersecurity Academy.",
+      "url": "https://www.facebook.com/share/p/1R26SEQ8Y3/",
+      "createdAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
       "id": "lancang-mekong-2026",
       "label": "MPTC × LANCANG-MEKONG COOPERATION",
       "title": "Lancang-Mekong Regional Cybersecurity Competition 2026 — Champion",
