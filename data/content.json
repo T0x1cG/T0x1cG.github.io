@@ -81,7 +81,8 @@
       ],
       "createdAt": "2026-12-20T00:00:00.000Z",
       "document": "assets/writeups/aica-ctf-2026/hidden-escrow.md",
-      "thumbnail": "assets/writeups/aica-ctf-2026/thumbs/hidden-escrow.webp"
+      "thumbnail": "assets/writeups/aica-ctf-2026/thumbs/hidden-escrow.webp",
+      "difficulty": "Hard"
     },
     {
       "id": "aica-ctf-2026-mole",

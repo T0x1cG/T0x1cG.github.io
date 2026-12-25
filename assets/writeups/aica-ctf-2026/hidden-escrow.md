@@ -1,6 +1,6 @@
 # Hidden Escrow
 
-**Category:** Forensics | **Event:** AICA CTF 2026
+**Category:** Forensics | **Difficulty:** Hard | **Event:** AICA CTF 2026
 
 ## 1. Unpack and identify the files
 
