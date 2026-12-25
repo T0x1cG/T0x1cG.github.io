@@ -629,7 +629,7 @@ function openCredential(type, id) {
   $("#dialogType").textContent = (type === "achievements" ? "ACHIEVEMENT" : "CERTIFICATE") + " / " + dateLabel(item.createdAt);
   $("#dialogContent").innerHTML =
     '<div class="credential-preview">' +
-      (item.image ? '<img src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.title) + '" />' : "") +
+      [item.image, ...(item.gallery || [])].filter(Boolean).map((image, index) => '<img src="' + escapeHtml(image) + '" alt="' + escapeHtml(item.title + (index ? " (image " + (index + 1) + ")" : "")) + '" />').join("") +
       '<h2>' + escapeHtml(item.title) + '</h2>' +
       '<p>' + escapeHtml(item.label + " · " + item.summary) + '</p>' +
       (resultUrl ? '<a class="article-external" href="' + escapeHtml(resultUrl.href) + '" target="_blank" rel="noopener noreferrer">View event / results ↗</a>' : '') +

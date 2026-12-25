@@ -318,6 +318,39 @@
       "createdAt": "2026-10-26T10:00:00.000Z"
     },
     {
+      "id": "singapore-cyber-conquest-2026",
+      "label": "CSA SINGAPORE · TRENDAI",
+      "title": "Singapore Cyber Conquest 2026 — 6th Place",
+      "summary": "6th in the Open Category · On-site finals at Singapore International Cyber Week, Marina Bay Sands",
+      "image": "assets/competitions/singapore-cyber-conquest-2026.webp",
+      "gallery": [
+        "assets/competitions/singapore-cyber-conquest-2026-certificate.webp"
+      ],
+      "tags": [
+        "CTF",
+        "team",
+        "Singapore"
+      ],
+      "body": "Placed 6th in the Open Category on-site finals of Singapore Cyber Conquest 2026 on October 14, 2026, during Singapore International Cyber Week. Awarded a Certificate of Achievement by the Cyber Security Agency of Singapore and TrendAI.",
+      "url": "https://www.csa.gov.sg/news-events/events/singapore-cyber-conquest-2026/",
+      "createdAt": "2026-10-14T10:00:00.000Z"
+    },
+    {
+      "id": "digital-dragons-2026-final",
+      "label": "DIGITAL DRAGONS · DA NANG",
+      "title": "Digital Dragons: The Cybersecurity Challenge 2026 — Finalist",
+      "summary": "Final round at VKU, Da Nang, Vietnam, representing CADT in the first year open to international teams",
+      "image": "assets/competitions/digital-dragons-2026.webp",
+      "tags": [
+        "CTF",
+        "team",
+        "DDC"
+      ],
+      "body": "Competed in the final round of Digital Dragons: The Cybersecurity Challenge (DDC 2026) on September 19–20, 2026 at the Vietnam-Korea University of Information and Communication Technology in Da Nang, representing the Cambodia Academy of Digital Technology.",
+      "url": "https://vku.udn.vn/?p=38488",
+      "createdAt": "2026-09-20T10:00:00.000Z"
+    },
+    {
       "id": "blackhat-mea-qualification-2026",
       "label": "BLACK HAT MEA · SAFCSP",
       "title": "BlackHat MEA Qualification CTF 2026 — 133rd Place",
