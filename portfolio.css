@@ -163,6 +163,7 @@ footer { grid-column: 1 / -1; border-top: 1px solid var(--line); padding: 23px 0
 .contact-arrow { margin-left: auto; color: var(--faint); }
 .contact-small { color: var(--muted); font-size: 12px; margin-top: 22px; }
 .loading-card { padding: 28px; color: var(--muted); border: 1px dashed var(--line); border-radius: 8px; }
+.profile-hero h1 { text-wrap: balance; }
 /* Writeup thumbnails and difficulty. */
 .writeup-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .writeup-grid > .loading-card { grid-column: 1 / -1; }
